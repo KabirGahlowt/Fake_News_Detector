@@ -14,7 +14,7 @@ Performance is evaluated using **accuracy, precision, recall, F1-score**, and **
  
 - `Fake.csv` → Fake news articles  
 - `True.csv` → Genuine news articles  
-
+- `Link` → https://www.kaggle.com/datasets/clmentbisaillon/fake-and-real-news-dataset
 Both are combined into a single dataset with an additional target column:
 - `fake` → Fake News  
 - `true` → True News  
